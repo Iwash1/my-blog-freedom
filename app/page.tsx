@@ -5,6 +5,7 @@ export default function HomePage() {
     <>
       <main>
         <Header />
+        <div style={{ height: "150vh" }} />
       </main>
     </>
   );
