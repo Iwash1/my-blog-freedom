@@ -1,11 +1,17 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import styles from "./Header.module.css";
 import IconButton from "../Menu/Menu";
 
 export default function Header() {
   const titleRowRef = useRef<HTMLDivElement>(null);
+
+  const [showFixedHeader, setShowFixedHeader] = useState(false);
+
+  useEffect(() => {
+    console.log("固定ヘッダーを表示するか", showFixedHeader);
+  }, [showFixedHeader]);
 
   useEffect(() => {
     const titleRow = titleRowRef.current;
@@ -18,6 +24,11 @@ export default function Header() {
 
     const observer = new IntersectionObserver((entries) => {
       console.log(entries[0].isIntersecting);
+      if (entries[0].isIntersecting === true) {
+        setShowFixedHeader(false);
+      } else {
+        setShowFixedHeader(true);
+      }
     }, Options);
 
     observer.observe(titleRow);
@@ -36,6 +47,8 @@ export default function Header() {
           <IconButton />
         </div>
       </div>
+
+      {showFixedHeader && <div>固定ヘッダーの仮表示</div>}
 
       <nav>
         <ul className={styles.categoryList}>
