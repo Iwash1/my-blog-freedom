@@ -48,7 +48,51 @@ export default function Header() {
         </div>
       </div>
 
-      {showFixedHeader && <div>固定ヘッダーの仮表示</div>}
+      <div
+        className={`${styles.fixedHeaderSettings} ${styles.fixedHeaderContainer} ${
+          showFixedHeader ? styles.headerVisible : styles.headerHidden
+        }`}
+      >
+        <div className={styles.headerFlex}>
+          <Link href="/" className={`${styles.fixedCf} ${styles.fixedTitleCf}`}>
+            <span className={styles.fixedBlogTitle}>イワシの自由基地</span>
+          </Link>
+
+          <nav>
+            <ul className={styles.fixedCategoryList}>
+              <li>
+                <Link href="/diary" className={styles.fixedCf}>
+                  <span>日記</span>
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/programming" className={styles.fixedCf}>
+                  <span>プログラミング</span>
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/game" className={styles.fixedCf}>
+                  <span>ゲーム</span>
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/stationery" className={styles.fixedCf}>
+                  <span>文具</span>
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/etc" className={styles.fixedCf}>
+                  <span>その他の趣味</span>
+                </Link>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
 
       <nav>
         <ul className={styles.categoryList}>
