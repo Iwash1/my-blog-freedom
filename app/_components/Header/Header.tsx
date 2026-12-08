@@ -10,10 +10,6 @@ export default function Header() {
   const [showFixedHeader, setShowFixedHeader] = useState(false);
 
   useEffect(() => {
-    console.log("固定ヘッダーを表示するか", showFixedHeader);
-  }, [showFixedHeader]);
-
-  useEffect(() => {
     const titleRow = titleRowRef.current;
     if (!titleRow) return;
 
@@ -23,7 +19,6 @@ export default function Header() {
     };
 
     const observer = new IntersectionObserver((entries) => {
-      console.log(entries[0].isIntersecting);
       if (entries[0].isIntersecting === true) {
         setShowFixedHeader(false);
       } else {
