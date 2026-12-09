@@ -30,6 +30,11 @@
   width: 100%;
 }
 
+.cf:hover,
+.fixedCf:hover {
+  background-color: antiquewhite;
+}
+
 .cf:hover::after,
 .fixedCf:hover::after {
   transform: scale(1, 1);
