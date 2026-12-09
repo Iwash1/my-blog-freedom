@@ -34,7 +34,7 @@ export default function Header() {
   return (
     <header className={styles.headerSettings}>
       <div className={styles.headerContainer} ref={titleRowRef}>
-        <Link href="/" className={`${styles.cf} ${styles.titleCf}`}>
+        <Link href="/" className={styles.titleCf}>
           <span className={styles.blogTitle}>イワシの自由基地</span>
         </Link>
 
@@ -49,7 +49,7 @@ export default function Header() {
         }`}
       >
         <div className={styles.headerFlex}>
-          <Link href="/" className={`${styles.fixedCf} ${styles.fixedTitleCf}`}>
+          <Link href="/" className={styles.fixedTitleCf}>
             <span className={styles.fixedBlogTitle}>イワシの自由基地</span>
           </Link>
 
