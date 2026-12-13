@@ -16,6 +16,11 @@
   text-decoration: none;
 }
 
+.cf:hover,
+.fixedCf:hover {
+  background-color: antiquewhite;
+}
+
 .cf::after,
 .fixedCf::after {
   background-color: chocolate;
@@ -28,11 +33,6 @@
   transform-origin: center top;
   transition: transform 0.3s;
   width: 100%;
-}
-
-.cf:hover,
-.fixedCf:hover {
-  background-color: antiquewhite;
 }
 
 .cf:hover::after,
