@@ -85,6 +85,7 @@ export default function HomePage() {
             </ul>
           </nav>
         </section>
+        <div style={{ height: "150vh" }} />
       </main>
     </>
   );
